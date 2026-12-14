@@ -90,5 +90,5 @@ GlideCut/
 
 ## 许可
 
-仅供个人学习、研究与自用，禁止商业转卖或捆绑收费。详见 [LICENSE](LICENSE)。
+本项目采用 MIT 开源许可，详见 [LICENSE](LICENSE)。
 如需授权、反馈或合作：keyframecc@foxmail.com
